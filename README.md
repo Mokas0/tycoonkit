@@ -133,13 +133,14 @@ CLIENT_URL=http://YOUR_IP_ADDRESS:3000
 
 Deploy as a dedicated website accessible from anywhere!
 
-**🚀 Simplest Guide:** See [SIMPLE_DEPLOY.md](./SIMPLE_DEPLOY.md) - Just 3 steps!
+**🚀 EASIEST:** See [EASIEST_DEPLOY.md](./EASIEST_DEPLOY.md) - Railway handles EVERYTHING in one place!
 
-**📖 Other Guides:**
+**📖 Other Options:**
+- [SIMPLE_DEPLOY.md](./SIMPLE_DEPLOY.md) - Vercel + Railway (2 services)
 - [QUICK_DEPLOY.md](./QUICK_DEPLOY.md) - Quick setup guide
 - [DEPLOYMENT.md](./DEPLOYMENT.md) - Detailed instructions
 
-**Recommended:** Vercel (Frontend) + Railway (Backend) - See SIMPLE_DEPLOY.md
+**Recommended:** Railway (all-in-one) - See EASIEST_DEPLOY.md
 
 ## Notes
 

@@ -8,6 +8,7 @@
     "start": "next start -H 0.0.0.0",
     "server": "node server/index.js",
     "dev:all": "concurrently \"npm run dev\" \"npm run server\"",
+    "start:production": "concurrently \"npm start\" \"node server/index.js\"",
     "get-ip": "node scripts/get-ip.js"
   },
   "dependencies": {
