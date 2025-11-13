@@ -41,8 +41,11 @@ git push -u origin main
    - Value: `*` (just a star/asterisk)
 9. Go to **Settings** → **Generate Domain**
 10. Copy the URL (looks like: `https://tycoonkit-production.up.railway.app`)
+    - **This is your BACKEND URL - save it!**
 
 **✅ Backend done! Save that URL!**
+
+**💡 What is this URL?** This is where your server runs. You'll need it in the next step.
 
 ---
 
@@ -52,14 +55,20 @@ git push -u origin main
 2. Click **"Add New"** → **"Project"**
 3. Import your GitHub repository
 4. Click **"Deploy"** (don't change any settings)
-5. After it deploys, go to **Settings** → **Environment Variables**
-6. Add this variable:
+5. After it deploys, you'll see a URL at the top (like `tycoonkit.vercel.app`)
+   - **This is your FRONTEND URL - save it too!**
+6. Go to **Settings** → **Environment Variables**
+7. Add this variable:
    - Name: `NEXT_PUBLIC_SERVER_URL`
-   - Value: Paste the Railway URL from Step 2 (the one you saved!)
-7. Go back to **Deployments** tab
-8. Click the **3 dots** (⋯) on the latest deployment → **Redeploy**
+   - Value: Paste the Railway URL from Step 2 (your BACKEND URL)
+8. Go back to **Deployments** tab
+9. Click the **3 dots** (⋯) on the latest deployment → **Redeploy**
 
 **✅ Frontend done!**
+
+**💡 What are these URLs?** 
+- **Frontend URL** = Where users visit your website
+- **Backend URL** = Where your server runs (from Step 2)
 
 ---
 
@@ -67,17 +76,24 @@ git push -u origin main
 
 1. Go back to Railway
 2. Go to **Settings** → **Variables**
-3. Change `CLIENT_URL` value to your Vercel URL (looks like: `https://tycoonkit.vercel.app`)
+3. Change `CLIENT_URL` value to your Vercel URL from Step 3 (your FRONTEND URL)
+   - Example: `https://tycoonkit.vercel.app`
 4. Railway will automatically redeploy
 
 **✅ All done!**
+
+**💡 Why?** This tells your backend to allow connections from your frontend.
 
 ---
 
 ## Your Website is Live! 🎉
 
 - **Frontend URL**: Your Vercel URL (share this with friends!)
-- **Backend URL**: Your Railway URL (keep this private)
+  - Example: `https://tycoonkit.vercel.app`
+- **Backend URL**: Your Railway URL (keep this private, only used for configuration)
+  - Example: `https://tycoonkit-production.up.railway.app`
+
+**💡 Still confused about URLs?** See [URL_EXPLANATION.md](./URL_EXPLANATION.md) for a detailed explanation!
 
 ---
 
