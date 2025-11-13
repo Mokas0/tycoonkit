@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: tycoonkit-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server/index.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: CLIENT_URL
+        value: https://your-frontend-url.vercel.app
+    healthCheckPath: /api/user/test
+
+  - type: web
+    name: tycoonkit-frontend
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NEXT_PUBLIC_SERVER_URL
+        value: https://tycoonkit-backend.onrender.com
+
